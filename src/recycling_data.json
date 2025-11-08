@@ -1,0 +1,1138 @@
+{
+  "Damaged Snitch Scanner": [],
+  "Burned Tick Pod": [],
+  "Power Rod": [
+    "Advanced Electrical Components",
+    "ARC Circuitry"
+  ],
+  "Magnetic Accelerator": [
+    "Advanced Mechanical Components",
+    "ARC Motion Core"
+  ],
+  "Damaged ARC Powercell": [
+    "ARC Alloy"
+  ],
+  "Damaged Fireball Burner": [
+    "ARC Alloy"
+  ],
+  "Damaged Wasp Driver": [
+    "ARC Alloy"
+  ],
+  "Fireball Burner": [
+    "ARC Alloy",
+    "Chemicals"
+  ],
+  "Wasp Driver": [
+    "ARC Alloy",
+    "Electrical Components"
+  ],
+  "Roots": [
+    "Assorted Seeds"
+  ],
+  "Tick Pod": [
+    "Chemicals",
+    "Metal Parts"
+  ],
+  "Pop Trigger": [
+    "Crude Explosives",
+    "ARC Alloy"
+  ],
+  "Advanced Electrical Components": [
+    "Electrical Components",
+    "Wires"
+  ],
+  "Ripped Safety Vest": [
+    "Magnet",
+    "Durable Cloth"
+  ],
+  "Mod Components": [
+    "Mechanical Components",
+    "Steel Spring"
+  ],
+  "Advanced Mechanical Components": [
+    "Mechanical Components",
+    "Wires"
+  ],
+  "Turbo Pump": [
+    "Mechanical Components",
+    "Oil",
+    "Oil",
+    "Oil"
+  ],
+  "Synthesized Fuel": [
+    "Oil",
+    "Plastic Parts"
+  ],
+  "Queen Reactor": [
+    "Power Rod",
+    "Magnetic Accelerator"
+  ],
+  "Projector": [
+    "Processor"
+  ],
+  "Alarm Clock": [
+    "Processor",
+    "Plastic Parts",
+    "Plastic Parts",
+    "Plastic Parts",
+    "Plastic Parts",
+    "Plastic Parts",
+    "Plastic Parts"
+  ],
+  "Radio": [
+    "Speaker Component",
+    "Sensors"
+  ],
+  "Processor": [
+    "Wires"
+  ],
+  "Voltage Converter": [
+    "Wires",
+    "Rubber Parts"
+  ],
+  "Rocketeer Driver": [
+    "Advanced Electrical Components",
+    "Advanced Electrical Components",
+    "ARC Alloy",
+    "ARC Alloy",
+    "ARC Alloy"
+  ],
+  "Bombardier Cell": [
+    "Advanced Mechanical Components",
+    "Advanced Mechanical Components",
+    "ARC Alloy",
+    "ARC Alloy"
+  ],
+  "Leaper Pulse Unit": [
+    "Advanced Mechanical Components",
+    "Advanced Mechanical Components",
+    "ARC Alloy",
+    "ARC Alloy",
+    "ARC Alloy"
+  ],
+  "ARC Circuitry": [
+    "ARC Alloy",
+    "ARC Alloy"
+  ],
+  "ARC Motion Core": [
+    "ARC Alloy",
+    "ARC Alloy"
+  ],
+  "Burned ARC Circuitry": [
+    "ARC Alloy",
+    "ARC Alloy"
+  ],
+  "Damaged ARC Motion Core": [
+    "ARC Alloy",
+    "ARC Alloy"
+  ],
+  "Damaged Hornet Driver": [
+    "ARC Alloy",
+    "ARC Alloy"
+  ],
+  "Hornet Driver": [
+    "ARC Alloy",
+    "ARC Alloy",
+    "Electrical Components",
+    "Electrical Components"
+  ],
+  "Sentinel Firing Core": [
+    "ARC Alloy",
+    "ARC Alloy",
+    "Mechanical Components",
+    "Mechanical Components",
+    "Mechanical Components"
+  ],
+  "Bastion Cell": [
+    "ARC Motion Core",
+    "ARC Motion Core",
+    "Advanced Mechanical Components",
+    "Advanced Mechanical Components"
+  ],
+  "Advanced ARC Powercell": [
+    "ARC Powercell",
+    "ARC Powercell"
+  ],
+  "Fertilizer": [
+    "Assorted Seeds",
+    "Assorted Seeds"
+  ],
+  "Olives": [
+    "Assorted Seeds",
+    "Assorted Seeds"
+  ],
+  "Portable TV": [
+    "Battery",
+    "Battery"
+  ],
+  "Broken Taser": [
+    "Battery",
+    "Battery",
+    "Wires",
+    "Wires"
+  ],
+  "Power Bank": [
+    "Battery",
+    "Battery",
+    "Wires",
+    "Wires"
+  ],
+  "Humidifier": [
+    "Canister",
+    "Canister",
+    "Wires",
+    "Wires"
+  ],
+  "Laboratory Reagents": [
+    "Chemicals",
+    "Chemicals",
+    "Crude Explosives",
+    "Crude Explosives"
+  ],
+  "Explosive Compound": [
+    "Crude Explosives",
+    "Crude Explosives"
+  ],
+  "Spring Cushion": [
+    "Durable Cloth",
+    "Durable Cloth",
+    "Steel Spring",
+    "Steel Spring"
+  ],
+  "Spotter Relay": [
+    "Electrical Components",
+    "Electrical Components",
+    "ARC Alloy"
+  ],
+  "Exodus Modules": [
+    "Magnet",
+    "Magnet",
+    "Mechanical Components"
+  ],
+  "Industrial Magnet": [
+    "Magnet",
+    "Magnet",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts"
+  ],
+  "Surveyor Vault": [
+    "Mechanical Components",
+    "Mechanical Components",
+    "ARC Alloy",
+    "ARC Alloy"
+  ],
+  "ARC Alloy": [
+    "Metal Parts",
+    "Metal Parts"
+  ],
+  "Battery": [
+    "Metal Parts",
+    "Metal Parts"
+  ],
+  "Simple Gun Parts": [
+    "Metal Parts",
+    "Metal Parts"
+  ],
+  "Motor": [
+    "Oil",
+    "Oil",
+    "Mechanical Components",
+    "Mechanical Components"
+  ],
+  "Remote Control": [
+    "Plastic Parts",
+    "Plastic Parts",
+    "Sensors"
+  ],
+  "Ruined Augment": [
+    "Plastic Parts",
+    "Plastic Parts",
+    "Rubber Parts",
+    "Rubber Parts"
+  ],
+  "Speaker Component": [
+    "Plastic Parts",
+    "Plastic Parts",
+    "Rubber Parts",
+    "Rubber Parts"
+  ],
+  "Wires": [
+    "Rubber Parts",
+    "Rubber Parts"
+  ],
+  "Water Filter": [
+    "Rubber Parts",
+    "Rubber Parts",
+    "Canister",
+    "Canister",
+    "Canister"
+  ],
+  "Heavy Gun Parts": [
+    "Simple Gun Parts",
+    "Simple Gun Parts"
+  ],
+  "Light Gun Parts": [
+    "Simple Gun Parts",
+    "Simple Gun Parts"
+  ],
+  "Medium Gun Parts": [
+    "Simple Gun Parts",
+    "Simple Gun Parts"
+  ],
+  "Rocket Thruster": [
+    "Synthesized Fuel",
+    "Synthesized Fuel",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts"
+  ],
+  "Rusted Shut Medical Kit": [
+    "Syringe",
+    "Syringe",
+    "Antiseptic"
+  ],
+  "Sensors": [
+    "Wires",
+    "Wires",
+    "Metal Parts",
+    "Metal Parts"
+  ],
+  "Damaged Rocketeer Driver": [
+    "ARC Alloy",
+    "ARC Alloy",
+    "ARC Alloy"
+  ],
+  "Agave": [
+    "Assorted Seeds",
+    "Assorted Seeds",
+    "Assorted Seeds"
+  ],
+  "Apricot": [
+    "Assorted Seeds",
+    "Assorted Seeds",
+    "Assorted Seeds"
+  ],
+  "Lemon": [
+    "Assorted Seeds",
+    "Assorted Seeds",
+    "Assorted Seeds"
+  ],
+  "Prickly Pear": [
+    "Assorted Seeds",
+    "Assorted Seeds",
+    "Assorted Seeds"
+  ],
+  "Broken Flashlight": [
+    "Battery",
+    "Battery",
+    "Battery",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts"
+  ],
+  "Crude Explosives": [
+    "Chemicals",
+    "Chemicals",
+    "Chemicals"
+  ],
+  "Oil": [
+    "Chemicals",
+    "Chemicals",
+    "Chemicals"
+  ],
+  "Duct Tape": [
+    "Fabric",
+    "Fabric",
+    "Fabric"
+  ],
+  "Magnet": [
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts"
+  ],
+  "Number Plate": [
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts"
+  ],
+  "Steel Spring": [
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts"
+  ],
+  "Mechanical Components": [
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Rubber Parts",
+    "Rubber Parts"
+  ],
+  "Canister": [
+    "Plastic Parts",
+    "Plastic Parts",
+    "Plastic Parts"
+  ],
+  "Crumpled Plastic Bottle": [
+    "Plastic Parts",
+    "Plastic Parts",
+    "Plastic Parts"
+  ],
+  "Syringe": [
+    "Plastic Parts",
+    "Plastic Parts",
+    "Plastic Parts",
+    "Chemicals",
+    "Chemicals"
+  ],
+  "Electrical Components": [
+    "Plastic Parts",
+    "Plastic Parts",
+    "Plastic Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts"
+  ],
+  "Cracked Bioscanner": [
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Battery",
+    "Battery",
+    "Battery",
+    "Battery",
+    "Battery"
+  ],
+  "Broken Handheld Radio": [
+    "Sensors",
+    "Sensors",
+    "Sensors",
+    "Wires",
+    "Wires",
+    "Wires"
+  ],
+  "Complex Gun Parts": [
+    "Simple Gun Parts",
+    "Simple Gun Parts",
+    "Simple Gun Parts"
+  ],
+  "Snitch Scanner": [
+    "ARC Alloy",
+    "ARC Alloy",
+    "ARC Alloy",
+    "ARC Alloy",
+    "Electrical Components",
+    "Electrical Components"
+  ],
+  "Great Mullein": [
+    "Assorted Seeds",
+    "Assorted Seeds",
+    "Assorted Seeds",
+    "Assorted Seeds"
+  ],
+  "Bicycle Pump": [
+    "Canister",
+    "Canister",
+    "Canister",
+    "Canister",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts"
+  ],
+  "Rusted Gear": [
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Mechanical Components",
+    "Mechanical Components"
+  ],
+  "Water Pump": [
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Oil",
+    "Oil"
+  ],
+  "Unusable Weapon": [
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Simple Gun Parts",
+    "Simple Gun Parts",
+    "Simple Gun Parts",
+    "Simple Gun Parts",
+    "Simple Gun Parts"
+  ],
+  "Broken Guidance System": [
+    "Processor",
+    "Processor",
+    "Processor",
+    "Processor"
+  ],
+  "Power Cable": [
+    "Wires",
+    "Wires",
+    "Wires",
+    "Wires"
+  ],
+  "Moss": [
+    "Chemicals",
+    "Chemicals",
+    "Chemicals",
+    "Chemicals",
+    "Chemicals"
+  ],
+  "Coolant": [
+    "Chemicals",
+    "Chemicals",
+    "Chemicals",
+    "Chemicals",
+    "Chemicals",
+    "Oil",
+    "Oil"
+  ],
+  "Rope": [
+    "Fabric",
+    "Fabric",
+    "Fabric",
+    "Fabric",
+    "Fabric"
+  ],
+  "Ruined Tactical Vest": [
+    "Fabric",
+    "Fabric",
+    "Fabric",
+    "Fabric",
+    "Fabric",
+    "Magnet"
+  ],
+  "Industrial Charger": [
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Voltage Converter"
+  ],
+  "Fried Motherboard": [
+    "Plastic Parts",
+    "Plastic Parts",
+    "Plastic Parts",
+    "Plastic Parts",
+    "Plastic Parts",
+    "Electrical Components"
+  ],
+  "Toaster": [
+    "Plastic Parts",
+    "Plastic Parts",
+    "Plastic Parts",
+    "Plastic Parts",
+    "Plastic Parts",
+    "Wires",
+    "Wires",
+    "Wires"
+  ],
+  "Cooling Coil": [
+    "Chemicals",
+    "Chemicals",
+    "Chemicals",
+    "Chemicals",
+    "Chemicals",
+    "Chemicals",
+    "Steel Spring",
+    "Steel Spring"
+  ],
+  "Durable Cloth": [
+    "Fabric",
+    "Fabric",
+    "Fabric",
+    "Fabric",
+    "Fabric",
+    "Fabric"
+  ],
+  "Polluted Air Filter": [
+    "Fabric",
+    "Fabric",
+    "Fabric",
+    "Fabric",
+    "Fabric",
+    "Fabric",
+    "Oil",
+    "Oil"
+  ],
+  "Damaged Heat Sink": [
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Wires",
+    "Wires"
+  ],
+  "Ruined Baton": [
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts"
+  ],
+  "Thermostat": [
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Sensors",
+    "Sensors"
+  ],
+  "Headphones": [
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Speaker Component",
+    "Speaker Component"
+  ],
+  "Industrial Battery": [
+    "Chemicals",
+    "Chemicals",
+    "Chemicals",
+    "Chemicals",
+    "Chemicals",
+    "Chemicals",
+    "Chemicals",
+    "Battery",
+    "Battery"
+  ],
+  "Ice Cream Scooper": [
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts"
+  ],
+  "Dog Collar": [
+    "Fabric",
+    "Fabric",
+    "Fabric",
+    "Fabric",
+    "Fabric",
+    "Fabric",
+    "Fabric",
+    "Fabric",
+    "Metal Parts"
+  ],
+  "Candle Holder": [
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts"
+  ],
+  "Frying Pan": [
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts"
+  ],
+  "Metal Brackets": [
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts"
+  ],
+  "Ruined Handcuffs": [
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts"
+  ],
+  "Rusted Bolts": [
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts"
+  ],
+  "Rusty ARC Steel": [
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts"
+  ],
+  "Rusted Tools": [
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Steel Spring"
+  ],
+  "Camera Lens": [
+    "Plastic Parts",
+    "Plastic Parts",
+    "Plastic Parts",
+    "Plastic Parts",
+    "Plastic Parts",
+    "Plastic Parts",
+    "Plastic Parts",
+    "Plastic Parts"
+  ],
+  "Expired Respirator": [
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Fabric",
+    "Fabric",
+    "Fabric",
+    "Fabric"
+  ],
+  "Dried-Out ARC Resin": [
+    "Plastic Parts",
+    "Plastic Parts",
+    "Plastic Parts",
+    "Plastic Parts",
+    "Plastic Parts",
+    "Plastic Parts",
+    "Plastic Parts",
+    "Plastic Parts",
+    "Plastic Parts"
+  ],
+  "Antiseptic": [
+    "Chemicals",
+    "Chemicals",
+    "Chemicals",
+    "Chemicals",
+    "Chemicals",
+    "Chemicals",
+    "Chemicals",
+    "Chemicals",
+    "Chemicals",
+    "Chemicals"
+  ],
+  "Ruined Parachute": [
+    "Fabric",
+    "Fabric",
+    "Fabric",
+    "Fabric",
+    "Fabric",
+    "Fabric",
+    "Fabric",
+    "Fabric",
+    "Fabric",
+    "Fabric"
+  ],
+  "Ruined Riot Shield": [
+    "Plastic Parts",
+    "Plastic Parts",
+    "Plastic Parts",
+    "Plastic Parts",
+    "Plastic Parts",
+    "Plastic Parts",
+    "Plastic Parts",
+    "Plastic Parts",
+    "Plastic Parts",
+    "Plastic Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts"
+  ],
+  "Tattered Clothes": [
+    "Fabric",
+    "Fabric",
+    "Fabric",
+    "Fabric",
+    "Fabric",
+    "Fabric",
+    "Fabric",
+    "Fabric",
+    "Fabric",
+    "Fabric",
+    "Fabric"
+  ],
+  "Degraded ARC Rubber": [
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts"
+  ],
+  "Tattered ARC Lining": [
+    "Fabric",
+    "Fabric",
+    "Fabric",
+    "Fabric",
+    "Fabric",
+    "Fabric",
+    "Fabric",
+    "Fabric",
+    "Fabric",
+    "Fabric",
+    "Fabric",
+    "Fabric"
+  ],
+  "Torn Blanket": [
+    "Fabric",
+    "Fabric",
+    "Fabric",
+    "Fabric",
+    "Fabric",
+    "Fabric",
+    "Fabric",
+    "Fabric",
+    "Fabric",
+    "Fabric",
+    "Fabric",
+    "Fabric"
+  ],
+  "ARC Performance Steel": [
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts"
+  ],
+  "Garlic Press": [
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts",
+    "Metal Parts"
+  ],
+  "Diving Goggles": [
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts"
+  ],
+  "Household Cleaner": [
+    "Chemicals",
+    "Chemicals",
+    "Chemicals",
+    "Chemicals",
+    "Chemicals",
+    "Chemicals",
+    "Chemicals",
+    "Chemicals",
+    "Chemicals",
+    "Chemicals",
+    "Chemicals",
+    "Chemicals",
+    "Chemicals"
+  ],
+  "Impure ARC Coolant": [
+    "Chemicals",
+    "Chemicals",
+    "Chemicals",
+    "Chemicals",
+    "Chemicals",
+    "Chemicals",
+    "Chemicals",
+    "Chemicals",
+    "Chemicals",
+    "Chemicals",
+    "Chemicals",
+    "Chemicals",
+    "Chemicals"
+  ],
+  "ARC Synthetic Resin": [
+    "Plastic Parts",
+    "Plastic Parts",
+    "Plastic Parts",
+    "Plastic Parts",
+    "Plastic Parts",
+    "Plastic Parts",
+    "Plastic Parts",
+    "Plastic Parts",
+    "Plastic Parts",
+    "Plastic Parts",
+    "Plastic Parts",
+    "Plastic Parts",
+    "Plastic Parts",
+    "Plastic Parts"
+  ],
+  "Cooling Fan": [
+    "Plastic Parts",
+    "Plastic Parts",
+    "Plastic Parts",
+    "Plastic Parts",
+    "Plastic Parts",
+    "Plastic Parts",
+    "Plastic Parts",
+    "Plastic Parts",
+    "Plastic Parts",
+    "Plastic Parts",
+    "Plastic Parts",
+    "Plastic Parts",
+    "Plastic Parts",
+    "Plastic Parts",
+    "Battery",
+    "Battery",
+    "Battery",
+    "Battery"
+  ],
+  "Deflated Football": [
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts"
+  ],
+  "ARC Coolant": [
+    "Chemicals",
+    "Chemicals",
+    "Chemicals",
+    "Chemicals",
+    "Chemicals",
+    "Chemicals",
+    "Chemicals",
+    "Chemicals",
+    "Chemicals",
+    "Chemicals",
+    "Chemicals",
+    "Chemicals",
+    "Chemicals",
+    "Chemicals",
+    "Chemicals",
+    "Chemicals"
+  ],
+  "ARC Thermo Lining": [
+    "Fabric",
+    "Fabric",
+    "Fabric",
+    "Fabric",
+    "Fabric",
+    "Fabric",
+    "Fabric",
+    "Fabric",
+    "Fabric",
+    "Fabric",
+    "Fabric",
+    "Fabric",
+    "Fabric",
+    "Fabric",
+    "Fabric",
+    "Fabric"
+  ],
+  "ARC Flex Rubber": [
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts"
+  ],
+  "Ruined Accordion": [
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Steel Spring",
+    "Steel Spring",
+    "Steel Spring"
+  ],
+  "Rubber Pad": [
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts",
+    "Rubber Parts"
+  ],
+  "Air Freshener": [],
+  "ARC Powercell": [],
+  "Assorted Seeds": [],
+  "Bloated Tuna Can": [],
+  "Blown Fuses": [],
+  "Blue Gate Communication Tower Key": [],
+  "Blue Gate Confiscation Room Key": [],
+  "Blue Gate Cellar Key": [],
+  "Blue Gate Village Key": [],
+  "Breathtaking Snow Globe": [],
+  "Buried City Hospital Key": [],
+  "Buried City JKV Employee Access Card": [],
+  "Buried City Residential Mastery Key": [],
+  "Buried City Town Hall Key": [],
+  "Cat Bed": [],
+  "Chemicals": [],
+  "Coffee Pot": [],
+  "Dam Control Tower Key": [],
+  "Dam Staff Room Key": [],
+  "Dam Surveillance Key": [],
+  "Dam Testing Annex Key": [],
+  "Dam Utility Key": [],
+  "Dart Board": [],
+  "Empty Wine Bottle": [],
+  "Expired Pasta": [],
+  "Fabric": [],
+  "Faded Photograph": [],
+  "Film Reel": [],
+  "Fine Wristwatch": [],
+  "Lance's Mixtape (5th Edition)": [],
+  "Light Bulb": [],
+  "Metal Parts": [],
+  "Mushroom": [],
+  "Music Album": [],
+  "Music Box": [],
+  "Painted Box": [],
+  "Patrol Car Key": [],
+  "Plastic Parts": [],
+  "Playing Cards": [],
+  "Poster of Natural Wonders": [],
+  "Pottery": [],
+  "Raider Hatch Key": [],
+  "Red Coral Jewelry": [],
+  "Resin": [],
+  "Rosary": [],
+  "Rubber Duck": [],
+  "Rubber Parts": [],
+  "Silver Teaspoon Set": [],
+  "Spaceport Container Storage Key": [],
+  "Spaceport Control Tower Key": [],
+  "Spaceport Trench Tower Key": [],
+  "Spaceport Warehouse Key": [],
+  "Statuette": [],
+  "Torn Book": [],
+  "Vase": [],
+  "Very Comfortable Pillow": [],
+  "Volcanic Rock": []
+}
